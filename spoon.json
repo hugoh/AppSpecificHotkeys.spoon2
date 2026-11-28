@@ -1,0 +1,7 @@
+{
+  "name": "AppSpecificHotkeys",
+  "author": "Hugo Haas",
+  "version": "0.0.0",
+  "description": "Hotkeys that work only while a given app is in front",
+  "minimumHSVersion": "1.0.0-beta.4"
+}
